@@ -1,0 +1,10 @@
+-- SQLite load script for the raw CSV files.
+-- In this repo the extraction step is handled by notebooks_or_scripts/01_extract.py,
+-- but the equivalent SQL flow would be:
+-- .mode csv
+-- .import --skip 1 data/raw/olist_customers_dataset.csv customers
+-- .import --skip 1 data/raw/olist_sellers_dataset.csv sellers
+-- .import --skip 1 data/raw/olist_orders_dataset.csv orders
+-- .import --skip 1 data/raw/olist_order_items_dataset.csv order_items
+-- .import --skip 1 data/raw/olist_order_payments_dataset.csv payments
+-- .import --skip 1 data/raw/olist_order_reviews_dataset.csv reviews
